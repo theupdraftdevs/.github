@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/YOUR-ORG-NAME/.github/blob/main/profile/logo.png?raw=true" alt="Updraft Devs logo" width="160" />
+<img src="https://github.com/YOUR-ORG-NAME/.github/blob/main/profile/logo.jpg?raw=true" alt="Updraft Devs logo" width="160" />
 
 # The Updraft Devs
 
